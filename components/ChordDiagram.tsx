@@ -4,6 +4,7 @@
 
 const FINGERINGS: Record<string, string> = {
   C: "x32010",
+  C7: "x32310",
   D: "xx0232",
   D7: "xx0212",
   Dm: "xx0231",
@@ -14,6 +15,7 @@ const FINGERINGS: Record<string, string> = {
   G7: "320001",
   A7: "x02020",
   Am: "x02210",
+  B7: "x21202",
 };
 
 const W = 88;

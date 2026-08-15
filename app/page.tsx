@@ -56,9 +56,6 @@ function SongCard({
 }
 
 export default function Home() {
-  const snapsvisor = songs.filter((s) => s.category === "snapsvisa");
-  const allsang = songs.filter((s) => s.category === "allsang");
-
   return (
     <main className="mx-auto w-full max-w-xl px-4 pb-16">
       <header className="pt-12 pb-8 text-center">
@@ -89,35 +86,13 @@ export default function Home() {
           id="snapsvisor-h"
           className="mb-3 font-display text-sm font-semibold uppercase tracking-[0.2em] text-accent"
         >
-          Snapsvisor
+          Visorna
         </h2>
         <div className="flex flex-col gap-3">
-          {snapsvisor.map((s, i) => (
+          {songs.map((s, i) => (
             <SongCard
               key={s.slug}
               nr={i + 1}
-              slug={s.slug}
-              title={s.title}
-              melody={s.melody}
-              chords={s.chords}
-              mode={s.mode}
-            />
-          ))}
-        </div>
-      </section>
-
-      <section aria-labelledby="allsang-h" className="mt-10">
-        <h2
-          id="allsang-h"
-          className="mb-3 font-display text-sm font-semibold uppercase tracking-[0.2em] text-accent"
-        >
-          Allsång i skymningen
-        </h2>
-        <div className="flex flex-col gap-3">
-          {allsang.map((s, i) => (
-            <SongCard
-              key={s.slug}
-              nr={snapsvisor.length + i + 1}
               slug={s.slug}
               title={s.title}
               melody={s.melody}

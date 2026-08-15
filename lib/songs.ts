@@ -23,7 +23,6 @@ export type Song = {
   /** Versgrupper — varje grupp renderas med luft emellan */
   sections: Line[][];
   note?: string;
-  category: "snapsvisa" | "allsang";
 };
 
 export const songs: Song[] = [
@@ -50,7 +49,6 @@ export const songs: Song[] = [
       ],
     ],
     note: "Kräftskivans obligatoriska öppning. Glaset töms på den instrumentala paus­en före sista raden.",
-    category: "snapsvisa",
   },
   {
     slug: "hell-and-gore",
@@ -75,7 +73,6 @@ export const songs: Song[] = [
       ],
     ],
     note: "Den fonetiska ”översättningen” — en garanterad skrattsuccé när gästerna läser innantill.",
-    category: "snapsvisa",
   },
   {
     slug: "tank-om-jag-hade",
@@ -105,7 +102,6 @@ export const songs: Song[] = [
         },
       ],
     ],
-    category: "snapsvisa",
   },
   {
     slug: "aldrig-vart-pa-snusen",
@@ -114,7 +110,7 @@ export const songs: Song[] = [
     mode: "inline",
     key: "C-dur",
     time: "3/4 (vals)",
-    chords: ["C", "F", "D7", "G7"],
+    chords: ["C", "C7", "F", "D7", "G7"],
     sections: [
       [
         {
@@ -136,7 +132,7 @@ export const songs: Song[] = [
       ],
       [
         {
-          c: "C          F",
+          c: "C     C7        F",
           t: "Skål, skål, för alla goda vänner",
         },
         {
@@ -154,7 +150,6 @@ export const songs: Song[] = [
       ],
     ],
     note: "Refrängen går på ”Bring back, bring back …”-delen av melodin.",
-    category: "snapsvisa",
   },
   {
     slug: "masen",
@@ -197,7 +192,6 @@ export const songs: Song[] = [
       ],
     ],
     note: "OP = O.P. Anderson, klassisk akvavit. Sjungs långsamt och innerligt — som en riktig sjömansballad.",
-    category: "snapsvisa",
   },
   {
     slug: "mera-brannvin",
@@ -244,7 +238,6 @@ export const songs: Song[] = [
       ],
     ],
     note: "Sjungs med knuten näve och stor patos. Marschtempo!",
-    category: "snapsvisa",
   },
   {
     slug: "nu-tar-vi-den",
@@ -267,7 +260,6 @@ export const songs: Song[] = [
         { t: "den lilla fina nubben!" },
       ],
     ],
-    category: "snapsvisa",
   },
   {
     slug: "sma-humlor",
@@ -291,7 +283,6 @@ export const songs: Song[] = [
       ],
     ],
     note: "Vifta med armarna som vingar på bzz-partiet. Obligatoriskt.",
-    category: "snapsvisa",
   },
   {
     slug: "kraftvisan",
@@ -315,7 +306,6 @@ export const songs: Song[] = [
       ],
     ],
     note: "”Kräftor kräva dessa drycker” — Strindbergs bevingade ord, här som visa.",
-    category: "snapsvisa",
   },
   {
     slug: "hej-tomtegubbar",
@@ -339,7 +329,6 @@ export const songs: Song[] = [
       ],
     ],
     note: "Julvisa på papperet — snapsvisa i praktiken, året runt.",
-    category: "snapsvisa",
   },
   {
     slug: "imse-vimse-kraftan",
@@ -359,7 +348,6 @@ export const songs: Song[] = [
       ],
     ],
     note: "Gör gärna fingerrörelserna. Värdigheten är ändå förlorad vid det här laget.",
-    category: "snapsvisa",
   },
   {
     slug: "sma-nubbarna",
@@ -384,7 +372,6 @@ export const songs: Song[] = [
         { t: "Glugg glugg glugg, glugg glugg glugg …" },
       ],
     ],
-    category: "snapsvisa",
   },
   {
     slug: "blinka-lilla-nubbe",
@@ -405,7 +392,6 @@ export const songs: Song[] = [
         { t: "snart i magen nere är!" },
       ],
     ],
-    category: "snapsvisa",
   },
   {
     slug: "sa-lunka-vi",
@@ -474,7 +460,6 @@ export const songs: Song[] = [
       ],
     ],
     note: "Bellmans odödliga dryckesvisa från 1700-talet. Frågepartiet sjungs växelvis: en frågar, alla svarar.",
-    category: "snapsvisa",
   },
   {
     slug: "gubben-noak",
@@ -495,7 +480,6 @@ export const songs: Song[] = [
         { t: "detta gjorde han." },
       ],
     ],
-    category: "snapsvisa",
   },
   {
     slug: "bort-allt-vad-oro-gor",
@@ -517,7 +501,6 @@ export const songs: Song[] = [
         { t: "vet, denna oljan ger humör!" },
       ],
     ],
-    category: "snapsvisa",
   },
   {
     slug: "punschen-kommer",
@@ -541,7 +524,6 @@ export const songs: Song[] = [
       ],
     ],
     note: "Passar när kaffet och punschen kommer fram — kvällens andra akt.",
-    category: "snapsvisa",
   },
   {
     slug: "ju-mer-vi-ar-tillsammans",
@@ -564,103 +546,67 @@ export const songs: Song[] = [
         { t: "ju gladare vi bli!" },
       ],
     ],
-    category: "snapsvisa",
   },
   {
-    slug: "fjariln-vingad",
-    title: "Fjäriln vingad syns på Haga",
-    melody: "Egen melodi — Bellman, Fredmans sång nr 64",
+    slug: "uti-var-mage",
+    title: "Uti vår mage",
+    melody: "Uti vår hage",
     mode: "inline",
-    key: "D-dur",
-    time: "2/4",
-    chords: ["D", "Em", "G", "A7"],
-    sections: [
-      [
-        {
-          c: "D        A7         D",
-          t: "Fjäriln vingad syns på Haga,",
-        },
-        {
-          c: "Em       A7           D",
-          t: "mellan dimmors frost och doft,",
-        },
-        {
-          c: "D           A7        D",
-          t: "sig sitt gröna skjul tillaga,",
-        },
-        {
-          c: "G     D      A7    D",
-          t: "och i blomman sin koj.",
-        },
-        {
-          c: "D            A7       D",
-          t: "Minsta kräk i kärr och syra,",
-        },
-        {
-          c: "Em      A7           D",
-          t: "nyss av solens värma väckt,",
-        },
-        {
-          c: "D           A7          D",
-          t: "till en ny högtidlig yra",
-        },
-        {
-          c: "Em     A7          D",
-          t: "eldas vid sefirens fläkt.",
-        },
-      ],
-    ],
-    note: "När skymningen faller och lyktorna tänds — då sitter den här perfekt.",
-    category: "allsang",
-  },
-  {
-    slug: "vem-kan-segla",
-    title: "Vem kan segla förutan vind",
-    melody: "Trad. folkvisa (Åland)",
-    mode: "inline",
-    key: "A-moll",
+    key: "E-moll",
     time: "3/4",
-    chords: ["Am", "Dm", "G", "C", "E7"],
+    chords: ["Em", "Am", "B7", "G", "D"],
     sections: [
       [
         {
-          c: "Am            Dm",
-          t: "Vem kan segla förutan vind?",
+          c: "Em                   B7    Em",
+          t: "Uti vår mage där växa begär,",
         },
         {
-          c: "G            C      E7",
-          t: "Vem kan ro utan åror?",
+          c: "     B7        Em",
+          t: "kom hjärtans kär.",
         },
         {
-          c: "Am             Dm",
-          t: "Vem kan skiljas från vännen sin",
+          c: "              Am            B7      Em",
+          t: "Vill du mig något så träffas vi där.",
         },
         {
-          c: "     Am      E7     Am",
-          t: "utan att fälla tårar?",
-        },
-      ],
-      [
-        {
-          c: "Am            Dm",
-          t: "Jag kan segla förutan vind,",
+          c: "G                      D",
+          t: "Kom kryddsill och kall potatis,",
         },
         {
-          c: "G           C      E7",
-          t: "jag kan ro utan åror,",
+          c: "Am                   B7",
+          t: "kom brännvin och quantum satis,",
         },
         {
-          c: "Am              Dm",
-          t: "men ej skiljas från vännen min",
+          c: "Em               Am",
+          t: "kom allt som kan drickas,",
         },
         {
-          c: "     Am      E7     Am",
-          t: "utan att fälla tårar.",
+          c: "     B7        Em",
+          t: "kom hjärtans fröjd!",
         },
       ],
     ],
-    note: "Kvällens sista sång, när månen står över vattnet.",
-    category: "allsang",
+    note: "Quantum satis = ”så mycket som behövs”. Sjungs vackert och vemodigt — tills sista raden.",
+  },
+  {
+    slug: "snapskanon",
+    title: "Snapskanon",
+    melody: "Broder Jakob",
+    mode: "enkel",
+    key: "C-dur",
+    time: "4/4",
+    chords: ["C", "G7"],
+    hint: "Sjungs som kanon i två eller fyra grupper, precis som Broder Jakob. Vampa C → G7 → C hela vägen — ett stadigt komp håller ihop rundsången.",
+    sections: [
+      [
+        { t: "Helan, halvan, helan, halvan," },
+        { t: "tersen med, tersen med." },
+        { t: "Sedan tar vi kvarten, sedan tar vi kvarten," },
+        { t: "kvinten med, kvinten med." },
+      ],
+    ],
+    note: "Helan–halvan–tersen–kvarten–kvinten är den klassiska supordningen — här som rundsång tills bordet är i fatt.",
   },
 ];
 
@@ -680,7 +626,3 @@ export function getNeighbours(slug: string): {
   };
 }
 
-/** Alla unika ackord som används, för ackordtabellerna */
-export const allChords = Array.from(
-  new Set(songs.flatMap((s) => s.chords))
-).sort();
