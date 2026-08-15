@@ -70,6 +70,28 @@ export default function Home() {
         </p>
       </header>
 
+      <section className="mb-8">
+        <Link
+          href="/allsang"
+          className="group flex items-center gap-4 rounded-2xl border border-accent/40 bg-accent/10 p-4 transition-colors active:bg-accent/20"
+        >
+          <span aria-hidden className="text-2xl">
+            🎸
+          </span>
+          <span className="min-w-0 flex-1">
+            <span className="block font-display text-lg font-semibold leading-tight">
+              Peters allsång
+            </span>
+            <span className="mt-0.5 block text-sm text-muted">
+              Glada gitarrlåtar — ackordföljder + länkar till text & ackord
+            </span>
+          </span>
+          <span aria-hidden className="text-muted">
+            ›
+          </span>
+        </Link>
+      </section>
+
       <section aria-label="Visorna">
         <div className="flex flex-col gap-3">
           {songs.map((s, i) => (
@@ -86,27 +108,6 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="mt-8">
-        <Link
-          href="/allsang"
-          className="group flex items-center gap-4 rounded-2xl border border-accent/40 bg-accent/10 p-4 transition-colors active:bg-accent/20"
-        >
-          <span aria-hidden className="text-2xl">
-            🎸
-          </span>
-          <span className="min-w-0 flex-1">
-            <span className="block font-display text-lg font-semibold leading-tight">
-              Peters allsång
-            </span>
-            <span className="mt-0.5 block text-sm text-muted">
-              Ackordföljder + länkar till text & ackord — svenskt och engelskt
-            </span>
-          </span>
-          <span aria-hidden className="text-muted">
-            ›
-          </span>
-        </Link>
-      </section>
     </main>
   );
 }

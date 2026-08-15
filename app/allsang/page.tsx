@@ -75,9 +75,10 @@ export default function AllsangPage() {
           Peters allsång
         </h1>
         <p className="mt-3 text-muted">
-          Ackordföljder och capo-tips här — texterna är skyddade och ligger
-          bakom länkarna, som öppnas direkt i mobilen. Följderna är vanliga
-          kompversioner och kan skilja sig från originalet.
+          Glada och upptempo — hela bordet ska sjunga. Ackordföljder och
+          capo-tips här; texterna är skyddade och ligger bakom länkarna, som
+          öppnas direkt i mobilen. Följderna är vanliga kompversioner och kan
+          skilja sig från originalet.
         </p>
       </header>
 
