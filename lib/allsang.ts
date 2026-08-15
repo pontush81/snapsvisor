@@ -185,6 +185,25 @@ export const allsangSongs: AllsangSong[] = [
     lang: "sv",
   },
 
+  {
+    title: "En kungens man",
+    artist: "Björn Afzelius",
+    chords: ["Am", "G", "F", "E"],
+    hint: "Förenklad kompversion — se länken för hela sättningen.",
+    url: ug("En kungens man Björn Afzelius"),
+    urlLabel: "Ultimate Guitar",
+    lang: "sv",
+  },
+  {
+    title: "Elden",
+    artist: "Lars Winnerbäck",
+    chords: ["A", "Asus4", "G", "D", "E"],
+    hint: "Ackord enligt everhill.",
+    url: "https://www.everhill.se/winnerback/text/elden.txt",
+    urlLabel: "everhill.se",
+    lang: "sv",
+  },
+
   // ── Engelskt ───────────────────────────────────────────────
   {
     title: "Sweet Caroline",
@@ -377,6 +396,23 @@ export const allsangSongs: AllsangSong[] = [
     chords: ["Bm", "F#7", "A", "E", "G", "D", "Em"],
     hint: "Klassiska rundgången — spelas ofta med capo 2 och Am-grepp.",
     url: ug("Hotel California Eagles"),
+    urlLabel: "Ultimate Guitar",
+    lang: "en",
+  },
+  {
+    title: "Proud Mary",
+    artist: "Creedence Clearwater Revival",
+    chords: ["D", "A", "Bm", "G"],
+    hint: "Introfiguren C–A hör till — se länken.",
+    url: ug("Proud Mary CCR"),
+    urlLabel: "Ultimate Guitar",
+    lang: "en",
+  },
+  {
+    title: "Friday I'm in Love",
+    artist: "The Cure",
+    chords: ["D", "G", "A", "Bm", "Em"],
+    url: ug("Friday I'm in Love The Cure"),
     urlLabel: "Ultimate Guitar",
     lang: "en",
   },
