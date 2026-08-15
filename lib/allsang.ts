@@ -136,6 +136,34 @@ export const allsangSongs: AllsangSong[] = [
     lang: "sv",
   },
 
+  {
+    title: "Trubaduren",
+    artist: "Magnus Uggla",
+    chords: ["G", "C", "D", "Em"],
+    hint: "Förenklad kompversion.",
+    url: ug("Trubaduren Magnus Uggla"),
+    urlLabel: "Ultimate Guitar",
+    lang: "sv",
+  },
+  {
+    title: "Leende guldbruna ögon",
+    artist: "Vikingarna",
+    chords: ["G", "C", "D"],
+    hint: "Förenklad kompversion — dansbandsklassikern alla kan.",
+    url: ug("Leende guldbruna ögon Vikingarna"),
+    urlLabel: "Ultimate Guitar",
+    lang: "sv",
+  },
+  {
+    title: "Jag vill ha en egen måne",
+    artist: "Ted Gärdestad",
+    chords: ["A", "F#m", "D", "E"],
+    hint: "Förenklad kompversion.",
+    url: ug("Jag vill ha en egen måne Ted Gärdestad"),
+    urlLabel: "Ultimate Guitar",
+    lang: "sv",
+  },
+
   // ── Engelskt ───────────────────────────────────────────────
   {
     title: "Sweet Caroline",
