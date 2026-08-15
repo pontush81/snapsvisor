@@ -28,7 +28,8 @@ function ug(query: string): string {
 //   Främling, För sent för Edelweiss, Flickorna på TV2, Ta mig till havet,
 //   Guld och gröna skogar, Leva livet, Vill ha dej, Jag kommer,
 //   Diggiloo Diggiley, Fyra Bugg & en Coca-Cola, Michelangelo, Måndagsbarn,
-//   17 år, Sommar och sol, Miljonär (saknar ackord), Tapetklister, Winnerbäck-låtarna
+//   17 år, Sommar och sol, Miljonär (saknar ackord), Tapetklister,
+//   Välkommen hit, Winnerbäck-låtarna
 //   Kom hem nu, Om du lämnade mig nu och Söndermarken (men Kom ihåg mig
 //   och Nån annan är åter på Pontus uttryckliga begäran 2026-08-15),
 //   Öppna landskap, Tusen bitar, En stund på jorden, Svag, Änglahund.
@@ -104,15 +105,6 @@ export const allsangSongs: AllsangSong[] = [
     chords: ["G", "C", "D", "Em"],
     hint: "Förenklad kompversion.",
     url: ug("När hela världen står utanför Jumper"),
-    urlLabel: "Ultimate Guitar",
-    lang: "sv",
-  },
-  {
-    title: "Välkommen hit",
-    artist: "Jumper",
-    chords: ["G", "C", "D", "Em"],
-    hint: "Förenklad kompversion.",
-    url: ug("Välkommen hit Jumper"),
     urlLabel: "Ultimate Guitar",
     lang: "sv",
   },
