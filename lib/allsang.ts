@@ -175,6 +175,16 @@ export const allsangSongs: AllsangSong[] = [
     lang: "en",
   },
 
+  {
+    title: "Kom",
+    artist: "Lars Winnerbäck",
+    chords: ["Em", "G", "D", "A", "F#7"],
+    hint: "Ackord enligt everhill.",
+    url: "https://www.everhill.se/winnerback/text/kom.txt",
+    urlLabel: "everhill.se",
+    lang: "sv",
+  },
+
   // ── Engelskt ───────────────────────────────────────────────
   {
     title: "Sweet Caroline",
