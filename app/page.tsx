@@ -69,16 +69,6 @@ export default function Home() {
           {songs.length} klassiker till kräftskivan — med texter och
           gitarrackord.
         </p>
-        <div className="mx-auto mt-6 max-w-md rounded-xl border border-border bg-surface p-3 text-left text-sm text-muted">
-          <p>
-            <span className="font-mono font-bold text-chord">C&thinsp;G7</span>{" "}
-            överst = enkel visa, kompa efter tipset.
-          </p>
-          <p className="mt-1">
-            <span className="italic">”Ackord i texten”</span> = ackorden står
-            radvis ovanför texten, som en tab.
-          </p>
-        </div>
       </header>
 
       <section aria-labelledby="snapsvisor-h">
