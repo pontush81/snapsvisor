@@ -29,8 +29,8 @@ export const allsangSongs: AllsangSong[] = [
     artist: "Lars Winnerbäck",
     chords: ["C", "Am", "F", "G", "Em"],
     hint: "Intro: F C G C · F Am G C · F G Em Am G",
-    url: ug("Kom hem nu Winnerbäck"),
-    urlLabel: "Ultimate Guitar",
+    url: "https://www.everhill.se/winnerback/",
+    urlLabel: "everhill.se",
     lang: "sv",
   },
   {
@@ -38,8 +38,8 @@ export const allsangSongs: AllsangSong[] = [
     artist: "Lars Winnerbäck & Miss Li",
     chords: ["G", "D", "Em", "C"],
     capo: "Capo 1",
-    url: ug("Om du lämnade mig nu Winnerbäck"),
-    urlLabel: "Ultimate Guitar",
+    url: "https://www.everhill.se/winnerback/",
+    urlLabel: "everhill.se",
     lang: "sv",
   },
   {
@@ -47,8 +47,8 @@ export const allsangSongs: AllsangSong[] = [
     artist: "Lars Winnerbäck",
     chords: ["G", "D", "C", "Am"],
     hint: "Förenklad kompversion — se länken för hela sättningen.",
-    url: ug("Söndermarken Winnerbäck"),
-    urlLabel: "Ultimate Guitar",
+    url: "https://www.everhill.se/winnerback/",
+    urlLabel: "everhill.se",
     lang: "sv",
   },
   {
