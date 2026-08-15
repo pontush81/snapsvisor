@@ -53,9 +53,6 @@ function SongCard({ song }: { song: AllsangSong }) {
 }
 
 export default function AllsangPage() {
-  const svenska = allsangSongs.filter((s) => s.lang === "sv");
-  const engelska = allsangSongs.filter((s) => s.lang === "en");
-
   return (
     <main className="mx-auto w-full max-w-xl px-4 pb-16">
       <nav className="pt-6">
@@ -81,29 +78,9 @@ export default function AllsangPage() {
         </p>
       </header>
 
-      <section aria-labelledby="sv-h" className="mt-8">
-        <h2
-          id="sv-h"
-          className="mb-3 font-display text-sm font-semibold uppercase tracking-[0.2em] text-accent"
-        >
-          Svenskt
-        </h2>
+      <section aria-label="Låtarna" className="mt-8">
         <div className="flex flex-col gap-3">
-          {svenska.map((s) => (
-            <SongCard key={s.title} song={s} />
-          ))}
-        </div>
-      </section>
-
-      <section aria-labelledby="en-h" className="mt-10">
-        <h2
-          id="en-h"
-          className="mb-3 font-display text-sm font-semibold uppercase tracking-[0.2em] text-accent"
-        >
-          Engelskt
-        </h2>
-        <div className="flex flex-col gap-3">
-          {engelska.map((s) => (
+          {allsangSongs.map((s) => (
             <SongCard key={s.title} song={s} />
           ))}
         </div>
