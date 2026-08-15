@@ -371,4 +371,13 @@ export const allsangSongs: AllsangSong[] = [
     urlLabel: "Ultimate Guitar",
     lang: "en",
   },
+  {
+    title: "Hotel California",
+    artist: "Eagles",
+    chords: ["Bm", "F#7", "A", "E", "G", "D", "Em"],
+    hint: "Klassiska rundgången — spelas ofta med capo 2 och Am-grepp.",
+    url: ug("Hotel California Eagles"),
+    urlLabel: "Ultimate Guitar",
+    lang: "en",
+  },
 ];
