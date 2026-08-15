@@ -63,11 +63,10 @@ export default function Home() {
           🦞
         </p>
         <h1 className="mt-3 font-display text-5xl font-black tracking-tight">
-          Snapsvisor
+          Kräftskiva
         </h1>
         <p className="mt-3 text-balance text-muted">
-          {songs.length} klassiker till kräftskivan — med texter och
-          gitarrackord.
+          {songs.length} klassiska snapsvisor — med texter och gitarrackord.
         </p>
       </header>
 
@@ -87,6 +86,27 @@ export default function Home() {
         </div>
       </section>
 
+      <section className="mt-8">
+        <Link
+          href="/allsang"
+          className="group flex items-center gap-4 rounded-2xl border border-accent/40 bg-accent/10 p-4 transition-colors active:bg-accent/20"
+        >
+          <span aria-hidden className="text-2xl">
+            🎸
+          </span>
+          <span className="min-w-0 flex-1">
+            <span className="block font-display text-lg font-semibold leading-tight">
+              Allsång till gitarren
+            </span>
+            <span className="mt-0.5 block text-sm text-muted">
+              Ackordföljder + länkar till text & ackord — svenskt och engelskt
+            </span>
+          </span>
+          <span aria-hidden className="text-muted">
+            ›
+          </span>
+        </Link>
+      </section>
     </main>
   );
 }

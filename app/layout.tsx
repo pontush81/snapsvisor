@@ -20,9 +20,9 @@ const jetbrains = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Snapsvisor till kräftskivan",
+  title: "Kräftskiva",
   description:
-    "20 klassiska snapsvisor och allsånger med texter och gitarrackord — mobilanpassat för festbordet.",
+    "Klassiska snapsvisor med texter och gitarrackord, plus allsång till gitarren — mobilanpassat för festbordet.",
 };
 
 export const viewport: Viewport = {
