@@ -21,6 +21,22 @@ function ug(query: string): string {
   );
 }
 
+// ── BLOCKLISTA — LÄGG ALDRIG TILLBAKA DESSA ──────────────────────────
+// Struket av Pontus (2026-08-15). Nya förslag får inte innehålla:
+// Svenskt: Vi drar till fjällen, Strövtåg i hembygden, Ett sista glas,
+//   Alla vill till himmelen, Boten Anna, En säng av rosor, Från och med du,
+//   Främling, För sent för Edelweiss, Flickorna på TV2, Ta mig till havet,
+//   Guld och gröna skogar, Leva livet, Vill ha dej, Jag kommer,
+//   Diggiloo Diggiley, Fyra Bugg & en Coca-Cola, Michelangelo, Måndagsbarn,
+//   17 år, Sommar och sol, Miljonär (saknar ackord), samtliga
+//   Winnerbäck-låtar (Kom hem nu, Om du lämnade mig nu, Söndermarken),
+//   Öppna landskap, Tusen bitar, En stund på jorden, Svag, Änglahund.
+// Engelskt: Dancing Queen, Mamma Mia, Livin' on a Prayer,
+//   Walking on Sunshine, I'm Gonna Be (500 Miles), Fast Car, Zombie,
+//   Perfect, Someone You Loved, Hey There Delilah,
+//   Knockin' on Heaven's Door, Let It Be, Good Riddance (Time of Your Life).
+// ─────────────────────────────────────────────────────────────────────
+
 export const allsangSongs: AllsangSong[] = [
   // ── Svenskt ────────────────────────────────────────────────
   {
@@ -28,14 +44,6 @@ export const allsangSongs: AllsangSong[] = [
     artist: "Gyllene Tider",
     chords: ["A", "D", "E"],
     url: ug("Sommartider Gyllene Tider"),
-    urlLabel: "Ultimate Guitar",
-    lang: "sv",
-  },
-  {
-    title: "Flickorna på TV2",
-    artist: "Gyllene Tider",
-    chords: ["A", "D", "E"],
-    url: ug("Flickorna på TV2 Gyllene Tider"),
     urlLabel: "Ultimate Guitar",
     lang: "sv",
   },
@@ -66,55 +74,11 @@ export const allsangSongs: AllsangSong[] = [
     lang: "sv",
   },
   {
-    title: "Ta mig till havet",
-    artist: "Peter Lundblad",
-    chords: ["G", "C", "D"],
-    hint: "Förenklad kompversion.",
-    url: ug("Ta mig till havet Peter Lundblad"),
-    urlLabel: "Ultimate Guitar",
-    lang: "sv",
-  },
-  {
-    title: "Guld och gröna skogar",
-    artist: "Hasse Andersson",
-    chords: ["G", "C", "D"],
-    url: ug("Guld och gröna skogar Hasse Andersson"),
-    urlLabel: "Ultimate Guitar",
-    lang: "sv",
-  },
-  {
     title: "Här kommer alla känslorna",
     artist: "Per Gessle",
     chords: ["G", "C", "D"],
     hint: "Förenklad kompversion.",
     url: ug("Här kommer alla känslorna Per Gessle"),
-    urlLabel: "Ultimate Guitar",
-    lang: "sv",
-  },
-  {
-    title: "Leva livet",
-    artist: "Jerry Williams",
-    chords: ["C", "F", "G7"],
-    hint: "Rakt rock’n’roll-komp.",
-    url: ug("Leva livet Jerry Williams"),
-    urlLabel: "Ultimate Guitar",
-    lang: "sv",
-  },
-  {
-    title: "Vill ha dej",
-    artist: "Freestyle",
-    chords: ["Am", "F", "C", "G"],
-    hint: "Förenklad kompversion.",
-    url: ug("Vill ha dej Freestyle"),
-    urlLabel: "Ultimate Guitar",
-    lang: "sv",
-  },
-  {
-    title: "Jag kommer",
-    artist: "Veronica Maggio",
-    chords: ["C", "G", "Am", "F"],
-    hint: "Förenklad kompversion.",
-    url: ug("Jag kommer Veronica Maggio"),
     urlLabel: "Ultimate Guitar",
     lang: "sv",
   },
@@ -126,61 +90,7 @@ export const allsangSongs: AllsangSong[] = [
     urlLabel: "Ultimate Guitar",
     lang: "sv",
   },
-  {
-    title: "Diggiloo Diggiley",
-    artist: "Herreys",
-    chords: ["G", "C", "D"],
-    hint: "Förenklad kompversion.",
-    url: ug("Diggiloo Diggiley Herreys"),
-    urlLabel: "Ultimate Guitar",
-    lang: "sv",
-  },
-  {
-    title: "Fyra Bugg & en Coca-Cola",
-    artist: "Lotta Engberg",
-    chords: ["G", "C", "D"],
-    hint: "Förenklad kompversion.",
-    url: ug("Fyra Bugg och en Coca Cola Lotta Engberg"),
-    urlLabel: "Ultimate Guitar",
-    lang: "sv",
-  },
-  {
-    title: "Michelangelo",
-    artist: "Björn Skifs",
-    chords: ["C", "F", "G"],
-    hint: "Förenklad kompversion.",
-    url: ug("Michelangelo Björn Skifs"),
-    urlLabel: "Ultimate Guitar",
-    lang: "sv",
-  },
 
-  {
-    title: "Måndagsbarn",
-    artist: "Veronica Maggio",
-    chords: ["C", "G", "Am", "F"],
-    hint: "Förenklad kompversion.",
-    url: ug("Måndagsbarn Veronica Maggio"),
-    urlLabel: "Ultimate Guitar",
-    lang: "sv",
-  },
-  {
-    title: "17 år",
-    artist: "Veronica Maggio",
-    chords: ["Am", "F", "C", "G"],
-    hint: "Förenklad kompversion.",
-    url: ug("17 år Veronica Maggio"),
-    urlLabel: "Ultimate Guitar",
-    lang: "sv",
-  },
-  {
-    title: "Sommar och sol",
-    artist: "Markoolio",
-    chords: ["C", "G", "F"],
-    hint: "Förenklad kompversion.",
-    url: ug("Sommar och sol Markoolio"),
-    urlLabel: "Ultimate Guitar",
-    lang: "sv",
-  },
 
   {
     title: "När hela världen står utanför",
@@ -212,22 +122,6 @@ export const allsangSongs: AllsangSong[] = [
 
   // ── Engelskt ───────────────────────────────────────────────
   {
-    title: "Dancing Queen",
-    artist: "ABBA",
-    chords: ["A", "D", "E", "F#m", "Bm"],
-    url: ug("Dancing Queen ABBA"),
-    urlLabel: "Ultimate Guitar",
-    lang: "en",
-  },
-  {
-    title: "Mamma Mia",
-    artist: "ABBA",
-    chords: ["D", "G", "A"],
-    url: ug("Mamma Mia ABBA"),
-    urlLabel: "Ultimate Guitar",
-    lang: "en",
-  },
-  {
     title: "Sweet Caroline",
     artist: "Neil Diamond",
     chords: ["A", "D", "E"],
@@ -250,24 +144,6 @@ export const allsangSongs: AllsangSong[] = [
     artist: "Bryan Adams",
     chords: ["D", "A", "Bm", "G"],
     url: ug("Summer of 69 Bryan Adams"),
-    urlLabel: "Ultimate Guitar",
-    lang: "en",
-  },
-  {
-    title: "Livin' on a Prayer",
-    artist: "Bon Jovi",
-    chords: ["Em", "C", "D"],
-    hint: "80-talets största refräng.",
-    url: ug("Livin on a Prayer Bon Jovi"),
-    urlLabel: "Ultimate Guitar",
-    lang: "en",
-  },
-  {
-    title: "Walking on Sunshine",
-    artist: "Katrina & the Waves",
-    chords: ["G", "C", "D"],
-    hint: "Förenklad kompversion.",
-    url: ug("Walking on Sunshine Katrina and the Waves"),
     urlLabel: "Ultimate Guitar",
     lang: "en",
   },
@@ -349,15 +225,6 @@ export const allsangSongs: AllsangSong[] = [
     chords: ["D", "C", "G"],
     hint: "Samma tre ackord runt, runt.",
     url: ug("Sweet Home Alabama Lynyrd Skynyrd"),
-    urlLabel: "Ultimate Guitar",
-    lang: "en",
-  },
-  {
-    title: "I'm Gonna Be (500 Miles)",
-    artist: "The Proclaimers",
-    chords: ["E", "A", "B7"],
-    hint: "Eller G–C–D med capo — ”da da da (da da da)!”",
-    url: ug("500 Miles Proclaimers"),
     urlLabel: "Ultimate Guitar",
     lang: "en",
   },
