@@ -30,8 +30,8 @@ function ug(query: string): string {
 //   Diggiloo Diggiley, Fyra Bugg & en Coca-Cola, Michelangelo, Måndagsbarn,
 //   17 år, Sommar och sol, Miljonär (saknar ackord), Tapetklister,
 //   Välkommen hit, Winnerbäck-låtarna
-//   Kom hem nu, Om du lämnade mig nu och Söndermarken (men Kom ihåg mig
-//   och Nån annan är åter på Pontus uttryckliga begäran 2026-08-15),
+//   Kom hem nu och Om du lämnade mig nu (men Kom ihåg mig, Nån annan
+//   och Söndermarken är åter på Pontus uttryckliga begäran 2026-08-15),
 //   Öppna landskap, Tusen bitar, En stund på jorden, Svag, Änglahund.
 // Engelskt: Dancing Queen, Mamma Mia, Livin' on a Prayer,
 //   Walking on Sunshine, I'm Gonna Be (500 Miles), Fast Car, Zombie,
@@ -154,6 +154,25 @@ export const allsangSongs: AllsangSong[] = [
     url: ug("Jag vill ha en egen måne Ted Gärdestad"),
     urlLabel: "Ultimate Guitar",
     lang: "sv",
+  },
+
+  {
+    title: "Söndermarken",
+    artist: "Lars Winnerbäck",
+    chords: ["Am", "C", "Dm", "G"],
+    hint: "Ackord enligt everhill.",
+    url: "https://www.everhill.se/winnerback/text/sondermarken.txt",
+    urlLabel: "everhill.se",
+    lang: "sv",
+  },
+  {
+    title: "Don't Look Back in Anger",
+    artist: "Oasis",
+    chords: ["C", "G", "Am", "E7", "F"],
+    hint: "Även Fm som färg i refrängen — se länken.",
+    url: ug("Don't Look Back in Anger Oasis"),
+    urlLabel: "Ultimate Guitar",
+    lang: "en",
   },
 
   // ── Engelskt ───────────────────────────────────────────────
