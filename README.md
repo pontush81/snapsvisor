@@ -1,10 +1,11 @@
 # Snapsvisor 🦞
 
-Mobilanpassad sajt med 20 klassiska snapsvisor och allsånger till kräftskivan —
+Mobilanpassad sajt med klassiska svenska snapsvisor till kräftskivan —
 med texter, melodiangivelser och gitarrackord.
 
-- **Enkla visor**: ackorden visas överst med ett kort komp-tips.
-- **Svårare visor**: ackorden visas radvis ovanför texten (tab-stil, monospace).
+- Ackorden visas radvis ovanför texten (tab-stil, monospace) så att bytena
+  syns exakt där de ska ske.
+- Jul- och vintervisor är medvetet utelämnade.
 - SVG-greppdiagram för alla ackord som används.
 - Textstorleksväxlare för skumt lyktljus.
 

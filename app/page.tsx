@@ -40,8 +40,8 @@ function SongCard({
               {c}
             </span>
           ))}
-          {mode === "inline" && (
-            <span className="ml-1 text-xs text-muted">ackord i texten</span>
+          {mode === "enkel" && (
+            <span className="ml-1 text-xs text-muted">kanon — vampa</span>
           )}
         </span>
       </span>
