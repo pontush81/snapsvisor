@@ -3,7 +3,7 @@ import Link from "next/link";
 import { allsangSongs, type AllsangSong } from "@/lib/allsang";
 
 export const metadata: Metadata = {
-  title: "Allsång till gitarren — Kräftskiva",
+  title: "Peters allsång — Kräftskiva",
   description:
     "Allsångslåtar med ackordföljder, capo-tips och länkar till text och ackord.",
 };
@@ -72,7 +72,7 @@ export default function AllsangPage() {
           🎸
         </p>
         <h1 className="mt-2 font-display text-4xl font-black leading-tight tracking-tight">
-          Allsång till gitarren
+          Peters allsång
         </h1>
         <p className="mt-3 text-muted">
           Ackordföljder och capo-tips här — texterna är skyddade och ligger

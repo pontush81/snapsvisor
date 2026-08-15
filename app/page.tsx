@@ -96,7 +96,7 @@ export default function Home() {
           </span>
           <span className="min-w-0 flex-1">
             <span className="block font-display text-lg font-semibold leading-tight">
-              Allsång till gitarren
+              Peters allsång
             </span>
             <span className="mt-0.5 block text-sm text-muted">
               Ackordföljder + länkar till text & ackord — svenskt och engelskt
