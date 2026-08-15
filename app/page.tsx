@@ -71,13 +71,7 @@ export default function Home() {
         </p>
       </header>
 
-      <section aria-labelledby="snapsvisor-h">
-        <h2
-          id="snapsvisor-h"
-          className="mb-3 font-display text-sm font-semibold uppercase tracking-[0.2em] text-accent"
-        >
-          Visorna
-        </h2>
+      <section aria-label="Visorna">
         <div className="flex flex-col gap-3">
           {songs.map((s, i) => (
             <SongCard
@@ -93,13 +87,6 @@ export default function Home() {
         </div>
       </section>
 
-      <footer className="mt-12 text-center text-xs text-muted">
-        <p>
-          Traditionella texter i vanligt förekommande varianter — snapsvisor
-          lever i muntlig tradition.
-        </p>
-        <p className="mt-1">Skål! 🥂</p>
-      </footer>
     </main>
   );
 }

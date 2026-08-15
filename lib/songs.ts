@@ -62,41 +62,6 @@ export const songs: Song[] = [
     note: "Kräftskivans obligatoriska öppning. Glaset töms på den instrumentala paus­en före sista raden.",
   },
   {
-    slug: "hell-and-gore",
-    title: "Hell and Gore",
-    melody: "Helan går — på ”engelska”",
-    mode: "inline",
-    key: "C-dur",
-    time: "2/4",
-    chords: ["C", "G7"],
-    sections: [
-      [
-        { c: "C", t: "Hell and gore," },
-        {
-          c: "                             G7",
-          t: "chung hop father Allan Allan lay!",
-        },
-        { t: "Hell and gore," },
-        {
-          c: "                       C",
-          t: "chung hop father Allan lay!",
-        },
-        { t: "And this one wants to hell and tar," },
-        {
-          c: "                         G7",
-          t: "he also not the half one gets.",
-        },
-        { c: "C", t: "Hell and gooore —" },
-        { t: "(drink!)" },
-        {
-          c: "G7                     C",
-          t: "chung hop father Allan lay!",
-        },
-      ],
-    ],
-    note: "Den fonetiska ”översättningen” — en garanterad skrattsuccé när gästerna läser innantill.",
-  },
-  {
     slug: "tank-om-jag-hade",
     title: "Tänk om jag hade lilla nubben",
     melody: "Marching Through Georgia",
