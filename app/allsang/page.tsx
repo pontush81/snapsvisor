@@ -73,8 +73,7 @@ export default function AllsangPage() {
         </h1>
         <p className="mt-3 text-muted">
           Ackordföljder och capo-tips här — texterna ligger bakom länkarna,
-          som öppnas direkt i mobilen. Följderna är vanliga kompversioner och
-          kan skilja sig från originalet.
+          som öppnas direkt i mobilen.
         </p>
       </header>
 
