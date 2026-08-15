@@ -155,15 +155,6 @@ export const allsangSongs: AllsangSong[] = [
   },
 
   {
-    title: "För sent för Edelweiss",
-    artist: "Håkan Hellström",
-    chords: ["G", "C", "D", "Em"],
-    hint: "Förenklad kompversion.",
-    url: ug("För sent för Edelweiss Håkan Hellström"),
-    urlLabel: "Ultimate Guitar",
-    lang: "sv",
-  },
-  {
     title: "Måndagsbarn",
     artist: "Veronica Maggio",
     chords: ["C", "G", "Am", "F"],
