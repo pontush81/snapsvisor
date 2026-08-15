@@ -162,15 +162,6 @@ export const allsangSongs: AllsangSong[] = [
     urlLabel: "Ultimate Guitar",
     lang: "sv",
   },
-  {
-    title: "Vi drar till fjällen",
-    artist: "Markoolio",
-    chords: ["C", "G", "Am", "F"],
-    hint: "Förenklad kompversion — 90-talsfesten är tillbaka.",
-    url: ug("Vi drar till fjällen Markoolio"),
-    urlLabel: "Ultimate Guitar",
-    lang: "sv",
-  },
 
   // ── Engelskt ───────────────────────────────────────────────
   {
