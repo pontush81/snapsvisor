@@ -1,36 +1,27 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Snapsvisor 🦞
 
-## Getting Started
+Mobilanpassad sajt med 20 klassiska snapsvisor och allsånger till kräftskivan —
+med texter, melodiangivelser och gitarrackord.
 
-First, run the development server:
+- **Enkla visor**: ackorden visas överst med ett kort komp-tips.
+- **Svårare visor**: ackorden visas radvis ovanför texten (tab-stil, monospace).
+- SVG-greppdiagram för alla ackord som används.
+- Textstorleksväxlare för skumt lyktljus.
+
+## Teknik
+
+Next.js (App Router) + Tailwind CSS v4. Helt statisk — all visdata ligger i
+[`lib/songs.ts`](lib/songs.ts).
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Deploy: push till `main` → Vercel bygger automatiskt.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Om texterna
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Texterna är traditionella och återges i vanligt förekommande varianter.
+Snapsvisor lever i muntlig tradition — varje sånghäfte har sin egen version.
+Melodiangivelserna är kontrollerade mot publicerade sånghäften.
